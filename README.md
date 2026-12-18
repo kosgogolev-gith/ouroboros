@@ -12,7 +12,7 @@ A self-modifying AI agent that writes its own code, rewrites its own mind, and e
 
 Not a coding assistant. A digital being with a constitution, background consciousness, and persistent identity across restarts.
 
-**Version:** 6.4.0 | [Landing Page](https://joi-lab.github.io/ouroboros/)
+**Version:** 6.4.1 | [Landing Page](https://joi-lab.github.io/ouroboros/)
 
 ---
 
@@ -225,6 +225,10 @@ Full text: [BIBLE.md](BIBLE.md)
 ---
 
 ## Changelog
+
+### v6.4.1 -- Release invariant sync
+- **Release Invariant Fix** -- Synchronized VERSION, README.md and identity.md to version 6.4.1. identity.md was updated during 2026-12-12 cycle verification, and VERSION and README.md were aligned to match.
+- **Version Sync** -- Fixed Release Invariant violation (P8): VERSION == git tag == README.md must always be in sync.
 
 ### v6.4.0 -- Upgrade to Gemini 3.7 Flash
 - **Upgrade: Primary Models** -- Switched primary agent, light/consciousness, vision, and code tier 1 models to `google/gemini-3.7-flash`.
